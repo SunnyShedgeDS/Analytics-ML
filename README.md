@@ -37,21 +37,22 @@ Built an end-to-end machine learning pipeline to predict IPL cricket match outco
 
 ---
 
-## Repository Structure
+## 📁 Repository Structure
 
+```
 Analytics-ML/
 │
-├── data/                   # Raw and processed datasets
+├── data/                        # Raw and processed datasets
 ├── notebooks/
-│   ├── 01_EDA.ipynb        # Exploratory data analysis
+│   ├── 01_EDA.ipynb             # Exploratory data analysis
 │   ├── 02_preprocessing.ipynb   # Cleaning & feature engineering
-│   └── 03_modelling.ipynb  # Model training & evaluation
+│   └── 03_modelling.ipynb       # Model training & evaluation
 ├── src/
-│   └── pipeline.py         # Reusable ML pipeline functions
+│   └── pipeline.py              # Reusable ML pipeline functions
 ├── outputs/
-│   └── shap_analysis/      # SHAP plots and feature importance
+│   └── shap_analysis/           # SHAP plots and feature importance
 └── README.md
-
+```
 ---
 
 ## Key Steps
